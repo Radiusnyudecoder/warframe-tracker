@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Warframe Relic and Prime Tracker banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Warframe Tracker banner">
 <defs>
   <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#f4efe4"/>
   </linearGradient>
 </defs>
 <rect width="1200" height="630" fill="url(#wash)"/>
-<circle cx="1010" cy="160" r="300" fill="#81a32f" fill-opacity=".10"/>
+<circle cx="1010" cy="160" r="300" fill="#607527" fill-opacity=".10"/>
 <circle cx="1130" cy="500" r="190" fill="#8e6b7b" fill-opacity=".12"/>
-<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#81a32f"/>
-<text x="96" y="251" fill="#241f19" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Warframe Relic and</text><text x="96" y="349" fill="#241f19" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Prime Tracker</text>
-<text x="96" y="415" fill="#6d6357" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Relic, Prime part and farming route tracking for Warframe</text>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#607527"/>
+<text x="96" y="300" fill="#241f19" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Warframe Tracker</text>
+<text x="96" y="366" fill="#6d6357" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Relic, Prime part and farming route tracking for Warframe</text>
 <text x="96" y="548" fill="#6d6357" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
 </svg>

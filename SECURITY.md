@@ -1,6 +1,6 @@
 # Security
 
-Warframe Relic and Prime Tracker is a local, offline utility. It does not collect analytics and does not
+Warframe Tracker is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
