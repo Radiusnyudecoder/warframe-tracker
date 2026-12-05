@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://radiusnyudecoder.github.io/warframe-tracker/"><img src="assets/hero.svg" alt="Warframe Tracker panel preview" width="920"></a>
+<a href="https://radiusnyudecoder.github.io/warframe-tracker/"><img src="assets/hero.svg" alt="Warframe Tracker preview banner" width="920"></a>
 </div>
 
 ## Why it stays small
@@ -71,34 +71,24 @@ Use it in offline and single-player modes only. The tool has no path to other pl
 ## Notes and answers
 
 <details>
-<summary>Does the warframe tracker read my account or inventory?</summary>
+<summary>Which Warframe version does this work with?</summary>
 
-No. Every relic, Prime part and resource value is entered by hand or imported from a list you paste in, and nothing is read from the game client. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+The panel is not wired into the Warframe binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>How does the farming calculator estimate run counts?</summary>
+<summary>Will Warframe online protection notice Warframe Tracker?</summary>
 
-It divides 100 by the drop chance of the part you selected, then adjusts for the number of relics you can open per run and your refinement level. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Warframe files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Can I track multiple Prime sets at once?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Each Prime frame and weapon keeps its own checklist, and the overview ranks every open set by how many parts are still missing, so the cheapest set to finish appears first.
+Everything lives in a data folder next to Warframe Tracker itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>What do the rotation timers cover?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Survival, defence, interception and excavation rotations each get a countdown you can start, pause and reset, with the reward tier for every A, B and C window shown. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Does it sync with Warframe updates automatically?</summary>
-
-No automatic sync. Drop tables are entered or edited by hand, and the snapshot keeps your previous values until you replace them after a patch. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Is this a replacement for the wiki or a spreadsheet?</summary>
-
-It replaces the bookkeeping, not the reference material. Keep the wiki open for mechanics, and use the tracker for what you own, what you need and how many runs remain.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Legal note
